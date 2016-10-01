@@ -29,3 +29,6 @@ just by looking at your model PreenFM1, I can see version 2 is an evolution (eve
 here is another example that everything should live in one repo: http://ixox.fr/forum/index.php?topic=69166.msg71614#msg71614
 
 *edit added: meanwhile I discover that [you are a SW engineer](http://ixox.fr/preenfm2/credit/), so I don't need to explain in so much details...*
+
+notes to self:
+* encode the entire manual and push
