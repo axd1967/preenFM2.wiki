@@ -14,6 +14,7 @@ and maybe also
 * links to interesting sites, such as https://www.youtube.com/watch?v=ZzsBu9vx98Q (which you should put in a playlist, so you can collect all related videos and link to it!)
 * FAQ (presently at http://ixox.fr/forum/index.php?topic=63377.0, could easily be a Markdown file that can - again - be shared and updated by everyone!)
 * the editor!
+* home page http://ixox.fr/preenfm2/
 
 and maybe also the compiled artefacts (that are now on http://ixox.fr/preenfm2/download/)! this is undoubtedly open for discussion, as derived artefacts don't really belong in a repo for various reasons; but while you're at concentrating everything, and because the binaries are not that big, why not version them too? then you don't need to update the preenFM2 site or use Dropbox (gah!) any more. (and BTW - there is only one firmware binary, called `pfm2` or even `pfm`, no need to add version numbers!).
 
