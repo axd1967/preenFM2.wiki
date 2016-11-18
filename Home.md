@@ -1,0 +1,3 @@
+This fork intends to stimulate the "open-soruce completeness" of the PreenFM2 synth.
+ 
+ For details, see the page `open-complete.md` ...
