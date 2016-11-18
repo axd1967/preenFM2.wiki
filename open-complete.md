@@ -7,6 +7,7 @@ however, there is an issue. this repo contains the sourcecode, but what is missi
 * user manual (now separate at http://ixox.fr/preenfm2/manual/, but in fact intimately linked to the firmware!!! imagine you add a feature to the firmware... you would also have to add changes to the manual! and in an ideal world, all those changes are done on a branch...)
 * PCB (manual, diagrams, ..., now at https://docs.google.com/spreadsheets/d/1Xt8gQqbJvMSSZ3lOPazCrE3Qu6qT4qbJweNDEm-yr78/edit#gid=0, and http://ixox.fr/preenfm2/build-it/thebuild/, rather linked to the firmware, no? just imagine you replace a encoder knob with more capabilities - it is likely the software would have to be updated too!)
 * build manual (now at http://ixox.fr/preenfm2/build-it/, not so linked with the sourcecode, but linked to the PCB, right? and think of the knob that changed... this must also be mentioned in the build manual, right? and I just discover the [P3 change](http://ixox.fr/forum/index.php?topic=69166.msg71603#msg71603), that will have to be documented somewhere, right!)
+* pictures (https://www.facebook.com/PreenFM/photos/)
 
 and maybe also
 * alternative banks (http://ixox.fr/preenfm2/download/)
